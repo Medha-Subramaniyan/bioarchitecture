@@ -28,4 +28,4 @@ npm run build    # static site in dist/
 
 `prefers-reduced-motion` disables smooth scroll and scrubbing; every reveal becomes a 320ms fade.
 
-Photography was gathered for study. Credit the photographers before publishing.
+Photography credits and licences are listed in the colophon at the end of the site.
