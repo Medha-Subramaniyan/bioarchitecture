@@ -685,9 +685,15 @@ async function boot() {
   }
   if (reduce) $('.seed').addEventListener('click', backToSeed);
 
+  // Build the cover intro now and park it at frame 0, so the cover already sits in
+  // its "before" state behind the loader. The wipe then uncovers that state and the
+  // intro plays during the wipe, instead of snapping back after the cover was shown.
+  const intro = coverIntro().pause(0);
+
   await runLoader();
   const exit = exitLoader();
-  exit.add(() => { lockScroll(false); coverIntro(); }, exit.duration() - 0.2);
+  exit.add(() => intro.play(), reduce ? 0 : 0.3);
+  exit.add(() => lockScroll(false), exit.duration());
   ScrollTrigger.refresh();
 }
 
