@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bioarchitecture: a field guide to grown buildings</title>
+  <meta name="description" content="A web zine on five buildings that learned from five organisms: the Gherkin, the Lotus Temple, Tao Zhu Yin Yuan, the Eden Project and the Bird's Nest." />
+  <meta name="theme-color" content="#1C1E18" />
+  <link rel="preload" as="image" href="/img/cover.jpg" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip label" href="#preface">Skip to content</a>
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__disc"><span class="label cursor__label">View</span></div>
+  </div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true" data-tone="dark">
+    <p class="label loader__brand">Bioarchitecture · Vol. 01</p>
+    <p class="label loader__status">Loading specimens</p>
+    <div class="loader__specimen" data-specimen="sponge" data-size="loader"></div>
+    <p class="serif-quote loader__quote">Grown, not built.</p>
+    <div class="loader__counter numeral-xl" aria-hidden="true">
+      <span class="digit"><span class="digit__strip">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span><span class="digit"><span class="digit__strip">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span><span class="digit"><span class="digit__strip">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span>
+    </div>
+    <div class="loader__track"><div class="loader__bar"></div></div>
+  </div>
+
+  <!-- Header -->
+  <header class="hdr" data-tone="dark">
+    <a class="hdr__brand" href="#top" data-cursor="Top">
+      <span class="label">Bioarchitecture</span>
+      <span class="caption hdr__issue">Vol. 01 · A field guide to grown buildings</span>
+    </a>
+    <div class="hdr__progress" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i>
+      <span class="label hdr__current">Preface</span>
+    </div>
+    <button class="hdr__menu label" type="button" aria-expanded="false" aria-controls="menu" data-cursor="Open">
+      <span class="hdr__menu-label">Chapters</span>
+      <span class="burger" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </header>
+
+  <!-- Chapters menu -->
+  <nav class="menu" id="menu" aria-label="All chapters" data-tone="dark" hidden>
+    <p class="label menu__kicker">All chapters</p>
+    <ul class="menu__cards">
+      <li><a class="card" href="#ch1" data-cursor="Read"><span class="card__img"><img src="/img/g1.jpg" alt="" width="1600" height="3091" loading="lazy" decoding="async"></span><span class="label card__n">Chapter I</span><span class="h3 card__t">The Gherkin</span><span class="latin card__o">Venus’ flower basket</span></a></li>
+      <li><a class="card" href="#ch2" data-cursor="Read"><span class="card__img"><img src="/img/l3.jpg" alt="" width="1303" height="2200" loading="lazy" decoding="async"></span><span class="label card__n">Chapter II</span><span class="h3 card__t">The Lotus Temple</span><span class="latin card__o">Sacred lotus</span></a></li>
+      <li><a class="card" href="#ch3" data-cursor="Read"><span class="card__img"><img src="/img/t1.jpg" alt="" width="1600" height="2400" loading="lazy" decoding="async"></span><span class="label card__n">Chapter III</span><span class="h3 card__t">Tao Zhu Yin Yuan</span><span class="latin card__o">Double helix</span></a></li>
+      <li><a class="card" href="#ch4" data-cursor="Read"><span class="card__img"><img src="/img/e1.jpg" alt="" width="1500" height="1498" loading="lazy" decoding="async"></span><span class="label card__n">Chapter IV</span><span class="h3 card__t">Eden Project Biomes</span><span class="latin card__o">Radiolaria</span></a></li>
+      <li><a class="card" href="#ch5" data-cursor="Read"><span class="card__img"><img src="/img/b1.jpg" alt="" width="1512" height="1871" loading="lazy" decoding="async"></span><span class="label card__n">Chapter V</span><span class="h3 card__t">Beijing National Stadium</span><span class="latin card__o">The woven nest</span></a></li>
+    </ul>
+    <div class="menu__foot">
+      <a class="label" href="#preface">Preface</a>
+      <a class="label" href="#coda">Coda</a>
+      <a class="label" href="#colophon">Colophon &amp; sources</a>
+      <p class="latin menu__line">Five organisms, five buildings.</p>
+    </div>
+  </nav>
+
+  <!-- Contents hover preview -->
+  <div class="preview" aria-hidden="true"><img src="/img/g1.jpg" alt=""></div>
+
+  <main class="main" id="main">
+
+    <!-- ============ COVER ============ -->
+    <section class="cover" id="top" data-tone="dark" data-bg="#1C1E18" data-chapter="Preface" aria-label="Cover">
+      <div class="cover__media"><img class="cover__img" src="/img/cover.jpg" alt="A temple room in Kyoto opening onto maple trees, their green reflected in a polished floor." width="2400" height="1800" fetchpriority="high"></div>
+      <div class="cover__shade"></div>
+      <div class="cover__inner grid">
+        <p class="serif-quote cover__quote" data-lines>Where architecture<br>meets sustainability.</p>
+        <div class="cover__intro">
+          <p class="body-l" data-lines>Bioarchitecture is a design philosophy that reimagines buildings as living, breathing extensions of the natural world, rather than static structures imposed upon it.</p>
+          <a class="pill" href="#preface" data-cursor="Begin"><span class="label">Begin reading</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
+        </div>
+        <ul class="cover__facts" data-fade>
+          <li class="label">Five buildings</li><li class="label">Five organisms</li><li class="label">1986 to 2018</li><li class="label">Scroll ↓</li>
+        </ul>
+        <h1 class="masthead" data-chars>BIOARCHITECTURE</h1>
+      </div>
+    </section>
+
+    <!-- ============ PREFACE + CONTENTS ============ -->
+    <section class="preface" id="preface" data-tone="light" data-bg="#EEE9E4" data-chapter="Preface">
+      <div class="grid preface__top">
+        <p class="label accent preface__kicker">Preface</p>
+        <p class="statement preface__statement" data-lines>For centuries we built against nature. These five buildings borrow from it instead: a sponge’s lattice, a flower’s shell, a helix’s twist, a bubble’s skin, a nest’s weave.</p>
+        <p class="body-l muted preface__sub" data-lines>Explore five groundbreaking examples of architects replacing conventional concrete and steel with nature-inspired structural logic, low-impact materials and living systems. Each chapter pairs an organism with the building it taught.</p>
+      </div>
+      <div class="contents grid">
+        <div class="contents__head"><span class="label">Contents</span><span class="label muted">Where · When</span><span class="label muted">Organism</span></div>
+        <ol class="contents__list">
+          <li><a class="row" href="#ch1" data-img="/img/g1.jpg" data-cursor="View"><span class="row__fill"></span><span class="label accent row__n">I</span><span class="h2 row__t">THE GHERKIN</span><span class="row__w"><span class="body-m">London, United Kingdom</span><span class="caption muted">2004</span></span><span class="latin row__o">Euplectella aspergillum</span><span class="row__thumb"><img src="/img/g1.jpg" alt="" loading="lazy"></span></a></li>
+          <li><a class="row" href="#ch2" data-img="/img/l3.jpg" data-cursor="View"><span class="row__fill"></span><span class="label accent row__n">II</span><span class="h2 row__t">THE LOTUS TEMPLE</span><span class="row__w"><span class="body-m">New Delhi, India</span><span class="caption muted">1986</span></span><span class="latin row__o">Nelumbo nucifera</span><span class="row__thumb"><img src="/img/l3.jpg" alt="" loading="lazy"></span></a></li>
+          <li><a class="row" href="#ch3" data-img="/img/t1.jpg" data-cursor="View"><span class="row__fill"></span><span class="label accent row__n">III</span><span class="h2 row__t">TAO ZHU YIN YUAN</span><span class="row__w"><span class="body-m">Taipei, Taiwan</span><span class="caption muted">2018</span></span><span class="latin row__o">the double helix</span><span class="row__thumb"><img src="/img/t1.jpg" alt="" loading="lazy"></span></a></li>
+          <li><a class="row" href="#ch4" data-img="/img/e1.jpg" data-cursor="View"><span class="row__fill"></span><span class="label accent row__n">IV</span><span class="h2 row__t">THE EDEN PROJECT BIOMES</span><span class="row__w"><span class="body-m">Cornwall, United Kingdom</span><span class="caption muted">2001</span></span><span class="latin row__o">Radiolaria</span><span class="row__thumb"><img src="/img/e1.jpg" alt="" loading="lazy"></span></a></li>
+          <li><a class="row" href="#ch5" data-img="/img/b1.jpg" data-cursor="View"><span class="row__fill"></span><span class="label accent row__n">V</span><span class="h2 row__t">BEIJING NATIONAL STADIUM</span><span class="row__w"><span class="body-m">Beijing, China</span><span class="caption muted">2008</span></span><span class="latin row__o">Nidus, the nest</span><span class="row__thumb"><img src="/img/b1.jpg" alt="" loading="lazy"></span></a></li>
+        </ol>
+        <p class="label muted contents__foot">Approx. 14 min read</p>
+        <p class="label muted contents__foot contents__foot--r">Best with sound off &amp; lights low</p>
+      </div>
+    </section>
+
+    <!-- ============ CHAPTER I ============ -->
+    <article class="ch ch1" id="ch1" data-tone="light" data-bg="#EEE9E4" data-chapter="I · The Gherkin" data-index="0" aria-labelledby="ch1-title">
+      <header class="grid ch__head">
+        <div class="chlabel"><span class="label">Chapter I</span><i></i><span class="label muted">01 / 05</span></div>
+        <h2 class="display-xl ch__title" id="ch1-title" data-chars>THE GHERKIN</h2>
+        <p class="latin muted ch__loc">30 St Mary Axe, City of London</p>
+      </header>
+      <div class="grid ch1__open">
+        <div class="ch1__left">
+          <dl class="metas">
+            <div class="meta"><dt class="label muted">Architect</dt><dd class="body-m">Foster + Partners</dd></div>
+            <div class="meta"><dt class="label muted">Completed</dt><dd class="body-m">2004</dd></div>
+            <div class="meta"><dt class="label muted">Height</dt><dd class="body-m">180 m · 41 storeys</dd></div>
+            <div class="meta"><dt class="label muted">Organism</dt><dd class="body-m">Venus’ flower basket</dd></div>
+          </dl>
+          <p class="statement" data-lines>A glass sponge from the deep Pacific taught a London tower how to breathe.</p>
+        </div>
+        <figure class="ch1__hero">
+          <div class="frame reveal-diagrid" data-scrub data-cursor="View"><img src="/img/g1.jpg" alt="The Gherkin at dusk, lit from within, rising behind a medieval church." width="1600" height="3091" loading="lazy" decoding="async"></div>
+          <figcaption class="figcap"><span class="label">Fig. 1.1</span><span class="caption muted">The diagrid skin: every diamond is a structural member, not decoration.</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="band band--pebble grid ch1__spec" aria-label="Specimen">
+        <figure class="ch1__drawing">
+          <div class="frame spec-main reveal-diagrid" data-cursor="View"><img src="/img/s2.jpg" alt="A cluster of white glass sponges standing on the dark sea floor." width="1920" height="1080" loading="lazy" decoding="async"></div>
+          <div class="frame spec-inset reveal-diagrid" data-cursor="View"><img src="/img/s1.jpg" alt="A preserved sponge skeleton, its open end showing a fine square lattice." width="2400" height="1222" loading="lazy" decoding="async"></div>
+          <figcaption class="caption muted">Fig. 1.2 · <em>Euplectella aspergillum</em>, alive at 2,000 m in the Gulf of Mexico. Inset: a dried skeleton, the lattice laid bare.</figcaption>
+        </figure>
+        <div class="ch1__spectext">
+          <div class="specimen">
+            <p class="label accent">Organism · Specimen 01</p>
+            <p class="latin">Euplectella aspergillum</p>
+            <p class="label muted">Venus’ flower basket</p>
+            <p class="body-m muted">A deep-sea glass sponge from the western Pacific. Its body is a tube of silica, finer than hair, woven into a lattice.</p>
+          </div>
+          <p class="label accent">Biological mechanism</p>
+          <p class="body-l" data-lines>The skeleton’s struts run in opposing spirals, crossed by rings. Load travels diagonally through the mesh and is shared by every strut, so the whole is far stronger than its parts. Water passes freely through the open walls, carrying food in and waste out: no pump required.</p>
+        </div>
+      </section>
+
+      <section class="grid ch1__trans" aria-label="Architectural translation">
+        <div class="ch1__sticky">
+          <p class="label accent">Architectural translation</p>
+          <p class="serif-quote" data-lines>Structure as skin;<br>skin as lung.</p>
+          <p class="body-l" data-lines>Foster + Partners wrapped the tower in a steel diagrid: a triangulated exoskeleton that carries gravity and wind at the perimeter and leaves every floor free of internal columns. The curved, tapering form lets wind slip around it rather than push against it.</p>
+          <p class="body-l muted" data-lines>Six triangular light wells spiral up through the floors. Like the sponge’s open walls, they let air move through the body of the building, drawing fresh air in and daylight deep into the plan.</p>
+        </div>
+        <figure class="ch1__detail">
+          <div class="frame reveal-diagrid" data-cursor="View"><img class="inner-zoom" src="/img/g2.jpg" alt="The Gherkin at night, its diamond-patterned glazing lit from within." width="1600" height="2400" loading="lazy" decoding="async"></div>
+          <figcaption class="figcap"><span class="label">Fig. 1.3</span><span class="caption muted">Glazing follows the lattice; darker panes mark the spiralling light wells.</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="grid metrics" aria-label="Impact">
+        <p class="label accent metrics__label">Impact</p>
+        <div class="metric"><span class="label muted">Metric 01</span><p class="metric__fig"><span class="numeral-m" data-count="50" data-prefix="≈">≈50</span><span class="h3 accent">%</span></p><p class="body-m muted">less energy than a comparable air-conditioned office tower, by design</p></div>
+        <div class="metric"><span class="label muted">Metric 02</span><p class="metric__fig"><span class="numeral-m" data-count="180">180</span><span class="h3 accent">m</span></p><p class="body-m muted">tall across 41 storeys, on a footprint narrower than its widest floor</p></div>
+        <div class="metric"><span class="label muted">Metric 03</span><p class="metric__fig"><span class="numeral-m" data-count="6">6</span><span class="h3 accent">wells</span></p><p class="body-m muted">spiralling light wells that work as natural ventilation shafts</p></div>
+      </section>
+
+      <figure class="bleed ch1__bleed">
+        <img data-parallax src="/img/g3.jpg" alt="The Gherkin's tapered crown against a blue sky." width="1600" height="3285" loading="lazy" decoding="async">
+        <figcaption class="latin">Built in 2004; still the template for breathing towers.</figcaption>
+      </figure>
+
+      <a class="next" href="#ch2" data-cursor="Next"><span class="label muted">Next chapter · II</span><span class="display-l next__title">THE LOTUS TEMPLE</span><svg class="next__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+    </article>
+
+    <!-- ============ CHAPTER II ============ -->
+    <article class="ch ch2" id="ch2" data-tone="light" data-bg="#C8C0B3" data-chapter="II · The Lotus Temple" data-index="1" aria-labelledby="ch2-title">
+      <header class="ch__head ch__head--center">
+        <div class="chlabel"><span class="label">Chapter II</span><i></i><span class="label muted">02 / 05</span></div>
+        <h2 class="display-xl ch__title" id="ch2-title" data-chars>THE LOTUS<br>TEMPLE</h2>
+        <p class="latin muted ch__loc">Bahá’í House of Worship, New Delhi</p>
+      </header>
+      <figure class="grid ch2__hero">
+        <div class="frame reveal-iris" data-cursor="View"><img src="/img/l1.jpg" alt="The Lotus Temple's white petals at sunset, approached along a raised walkway." width="2400" height="1600" loading="lazy" decoding="async"></div>
+      </figure>
+      <dl class="grid metas metas--row">
+        <div class="meta"><dt class="label muted">Architect</dt><dd class="body-m">Fariborz Sahba</dd></div>
+        <div class="meta"><dt class="label muted">Completed</dt><dd class="body-m">1986</dd></div>
+        <div class="meta"><dt class="label muted">Seats</dt><dd class="body-m">2,500 · no internal columns</dd></div>
+        <div class="meta"><dt class="label muted">Organism</dt><dd class="body-m">Sacred lotus</dd></div>
+      </dl>
+      <section class="grid ch2__spec" aria-label="Specimen">
+        <div class="specimen ch2__card">
+          <p class="label accent">Organism · Specimen 02</p>
+          <p class="latin">Nelumbo nucifera</p>
+          <p class="label muted">Sacred lotus</p>
+          <p class="body-m muted">Rooted in mud, opening in sunlight. A symbol of purity across South Asia, and a lesson in lightweight shells.</p>
+        </div>
+        <figure class="ch2__art">
+          <div class="frame reveal-iris" data-cursor="View"><img src="/img/n1.jpg" alt="A pink sacred lotus fully open, petals cupped around a yellow seed head." width="2400" height="2400" loading="lazy" decoding="async"></div>
+          <figcaption class="caption muted">Fig. 2.2 · Petals open in whorls, each layer bracing the next.</figcaption>
+        </figure>
+        <div class="ch2__mech">
+          <p class="label accent">Biological mechanism</p>
+          <p class="body-m">A lotus petal is a thin shell that gains its stiffness from curvature rather than thickness. Petals open in concentric whorls, each layer bracing the next, while the flower floats on still water that tempers the air around it.</p>
+        </div>
+      </section>
+      <p class="serif-quote ch2__quote"><span class="q-line">Strength from curvature,</span><br><span class="q-line">not from mass.</span></p>
+      <section class="grid ch2__trans" aria-label="Architectural translation">
+        <div class="ch2__text">
+          <p class="label accent">Architectural translation</p>
+          <p class="body-l" data-lines>Sahba built 27 free-standing concrete petals, clad in white Greek Pentelic marble and arranged in three rings of nine. The thin, doubly curved shells span the hall without a single internal column.</p>
+          <p class="body-l muted" data-lines>Nine reflecting pools ring the temple. Air passing over the water cools before it is drawn in at the base; warm air rises through the hall and leaves through the opening at the crown: a flower floating on its own climate.</p>
+          <figure>
+            <div class="frame reveal-iris" data-cursor="View"><img src="/img/l2.jpg" alt="Two marble petal shells against a deep blue sky." width="2400" height="1600" loading="lazy" decoding="async"></div>
+            <figcaption class="figcap"><span class="label">Fig. 2.3</span><span class="caption muted">Outer petals form the entrances; inner ones fold into the roof.</span></figcaption>
+          </figure>
+        </div>
+        <figure class="ch2__tall">
+          <div class="frame reveal-iris" data-cursor="View"><img data-drift src="/img/l3.jpg" alt="The temple's petals seen across a turquoise reflecting pool." width="1303" height="2200" loading="lazy" decoding="async"></div>
+          <figcaption class="figcap"><span class="label">Fig. 2.4</span><span class="caption muted">From the pools: the shells read as one flower at eye level.</span></figcaption>
+        </figure>
+      </section>
+      <section class="grid metrics metrics--center" aria-label="Impact">
+        <p class="label accent metrics__label">Impact</p>
+        <div class="metric"><span class="label muted">Metric 01</span><p class="metric__fig"><span class="numeral-m" data-count="27">27</span><span class="h3 accent">petals</span></p><p class="body-m muted">free-standing, marble-clad concrete shells in three rings of nine</p></div>
+        <div class="metric"><span class="label muted">Metric 02</span><p class="metric__fig"><span class="numeral-m" data-count="9">9</span><span class="h3 accent">pools</span></p><p class="body-m muted">reflecting pools that cool the air before it enters the hall</p></div>
+        <div class="metric"><span class="label muted">Metric 03</span><p class="metric__fig"><span class="numeral-m" data-count="34" data-prefix="≈">≈34</span><span class="h3 accent">m</span></p><p class="body-m muted">height of the hall, which seats 2,500 without internal columns</p></div>
+      </section>
+      <a class="next" href="#ch3" data-cursor="Next"><span class="label muted">Next chapter · III</span><span class="display-l next__title">TAO ZHU YIN YUAN</span><svg class="next__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+    </article>
+
+    <!-- ============ CHAPTER III ============ -->
+    <article class="ch ch3" id="ch3" data-tone="dark" data-bg="#1C1E18" data-chapter="III · Tao Zhu Yin Yuan" data-index="2" aria-labelledby="ch3-title">
+      <div class="grid ch3__open">
+        <header class="ch3__head">
+          <div class="chlabel"><span class="label">Chapter III</span><i></i><span class="label muted">03 / 05</span></div>
+          <h2 class="display-xl ch3__title" id="ch3-title" aria-label="Tao Zhu Yin Yuan">
+            <span class="turn" style="--i:0" aria-hidden="true">TAO</span>
+            <span class="turn" style="--i:1" aria-hidden="true">ZHU</span>
+            <span class="turn" style="--i:2" aria-hidden="true">YIN</span>
+            <span class="turn" style="--i:3" aria-hidden="true">YUAN</span>
+          </h2>
+          <p class="label accent ch3__turnnote">Each line turns 1.5°. The tower turns 4.5° a floor</p>
+        </header>
+        <figure class="ch3__hero">
+          <div class="frame reveal-slices" data-cursor="View"><img src="/img/t1.jpg" alt="Tao Zhu Yin Yuan's twisting balconies overflowing with trees." width="1600" height="2400" loading="lazy" decoding="async"></div>
+          <figcaption class="figcap"><span class="label">Fig. 3.1</span><span class="caption muted">Xinyi District, Taipei. Balconies step around the core like rungs.</span></figcaption>
+        </figure>
+        <dl class="metas metas--row4 ch3__metas">
+          <div class="meta"><dt class="label muted">Architect</dt><dd class="body-m">Vincent Callebaut Architectures</dd></div>
+          <div class="meta"><dt class="label muted">Completed</dt><dd class="body-m">2018</dd></div>
+          <div class="meta"><dt class="label muted">Height</dt><dd class="body-m">≈93 m · 21 storeys</dd></div>
+          <div class="meta"><dt class="label muted">Organism</dt><dd class="body-m">The double helix</dd></div>
+        </dl>
+        <p class="statement ch3__statement" data-lines>A tower that turns toward the sun and grows a forest on the way up.</p>
+      </div>
+      <section class="band band--bark ch3__helix" aria-label="The twist from above">
+        <p class="label muted ch3__helixcap">Fig. 3.2 · From above, the twist: each floor turned 4.5° from the one below. Under construction, 2017.</p>
+        <div class="frame helix reveal-slices" data-cursor="View"><img src="/img/t3.jpg" alt="Aerial view of the tower mid-construction, its floors visibly rotating as they rise." width="2400" height="1800" loading="lazy" decoding="async"></div>
+      </section>
+      <section class="grid ch3__spec" aria-label="Specimen">
+        <div class="specimen ch3__card">
+          <p class="label accent">Structure · Specimen 03</p>
+          <p class="latin">the double helix</p>
+          <p class="label muted">DNA · and the sun-seeking shoot</p>
+          <p class="body-m muted">Two strands coil around a shared axis, each rung offset a few degrees from the last. Climbing shoots twist in a similar way as they turn toward light.</p>
+        </div>
+        <div class="ch3__mech">
+          <p class="label accent">Biological mechanism</p>
+          <p class="body-l" data-lines>A helix lets a structure rise while turning. Each step is rotated slightly from the one below, so nothing sits directly in the shadow of what is above it: the same geometry that lets a growing shoot keep finding the sun.</p>
+        </div>
+      </section>
+      <section class="ch3__trans" aria-label="Architectural translation">
+        <figure class="ch3__forest">
+          <div class="frame" data-cursor="View"><img class="forest-img" src="/img/t2.jpg" alt="The full height of the tower, wrapped in planted terraces." width="1600" height="2145" loading="lazy" decoding="async"><span class="forest-vignette"></span></div>
+        </figure>
+        <div class="ch3__text">
+          <p class="label accent">Architectural translation</p>
+          <p class="body-l" data-lines>Callebaut rotated each floor 4.5° from the one below, twisting the tower a full 90° over 21 storeys. The twist staggers every terrace, so each one has open sky above it: enough sun and rain to plant on every level.</p>
+          <p class="body-l muted" data-lines>Around 23,000 trees and shrubs grow on the balconies, façades and roof: a vertical forest designed to absorb roughly 130 tonnes of CO₂ a year while shading the apartments behind it.</p>
+          <p class="figcap"><span class="label">Fig. 3.3</span><span class="caption muted">Planting depth is built into every slab edge.</span></p>
+        </div>
+      </section>
+      <section class="grid ch3__metrics" aria-label="Impact">
+        <div class="ch3__big">
+          <p class="label accent">Impact</p>
+          <p class="numeral-xl"><span data-count="90">90</span>°</p>
+          <p class="body-m muted">total twist across 21 storeys, 4.5° per floor, so no terrace shades the one beneath it</p>
+        </div>
+        <div class="ch3__stack">
+          <div class="metric"><span class="label muted">Metric 02</span><p class="metric__fig"><span class="numeral-m" data-count="23000">23,000</span><span class="h3 accent">plants</span></p><p class="body-m muted">trees and shrubs planted on balconies, façades and roof</p></div>
+          <div class="metric"><span class="label muted">Metric 03</span><p class="metric__fig"><span class="numeral-m" data-count="130" data-prefix="≈">≈130</span><span class="h3 accent">t CO₂ / yr</span></p><p class="body-m muted">carbon the planting is designed to absorb each year (architect’s estimate)</p></div>
+        </div>
+      </section>
+      <a class="next" href="#ch4" data-cursor="Next"><span class="label muted">Next chapter · IV</span><span class="display-l next__title">THE EDEN PROJECT BIOMES</span><svg class="next__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+    </article>
+
+    <!-- ============ CHAPTER IV ============ -->
+    <article class="ch ch4" id="ch4" data-tone="light" data-bg="#EEE9E4" data-chapter="IV · Eden Project Biomes" data-index="3" aria-labelledby="ch4-title">
+      <div class="grid ch4__open">
+        <header class="ch4__head">
+          <div class="chlabel"><span class="label">Chapter IV</span><i></i><span class="label muted">04 / 05</span></div>
+          <h2 class="display-xl ch__title" id="ch4-title" data-chars>THE EDEN<br>PROJECT<br>BIOMES</h2>
+          <p class="latin muted ch__loc">Bodelva, Cornwall, United Kingdom</p>
+        </header>
+        <figure class="ch4__hero">
+          <div class="hex reveal-hex" data-cursor="View"><img src="/img/e1.jpg" alt="Hexagonal ETFE cushions of a biome, glowing amber." width="1500" height="1498" loading="lazy" decoding="async"></div>
+        </figure>
+        <dl class="metas metas--row4 ch4__metas">
+          <div class="meta"><dt class="label muted">Architect</dt><dd class="body-m">Grimshaw</dd></div>
+          <div class="meta"><dt class="label muted">Opened</dt><dd class="body-m">2001</dd></div>
+          <div class="meta"><dt class="label muted">Biomes</dt><dd class="body-m">Rainforest + Mediterranean</dd></div>
+          <div class="meta"><dt class="label muted">Organism</dt><dd class="body-m">Radiolaria &amp; soap bubbles</dd></div>
+        </dl>
+        <p class="statement ch4__statement" data-lines>The skin of a soap bubble, scaled up to hold a rainforest.</p>
+      </div>
+      <section class="grid ch4__spec" aria-label="Specimen">
+        <figure class="ch4__art">
+          <div class="frame ch4__plate" data-cursor="View"><img src="/img/h1.jpg" alt="Ernst Haeckel's lithograph of radiolarian skeletons: spined, lattice-walled spheres." width="1600" height="2265" loading="lazy" decoding="async"></div>
+          <div class="hex reveal-hex ch4__foam" data-cursor="View"><img src="/img/f1.jpg" alt="Close-up of soap foam: bubbles pressed into polygons." width="1278" height="1675" loading="lazy" decoding="async"></div>
+          <figcaption class="caption muted">Fig. 4.2 · Radiolaria, from Haeckel's <em>Kunstformen der Natur</em>, 1904. Right: foam, where bubbles meet at 120°.</figcaption>
+        </figure>
+        <div class="ch4__side">
+          <div class="specimen">
+            <p class="label accent">Organism · Specimen 04</p>
+            <p class="latin">Radiolaria</p>
+            <p class="label muted">Radiolarians · and the soap bubble</p>
+            <p class="body-m muted">Single-celled plankton with mineral skeletons of startling precision; Ernst Haeckel drew hundreds of them.</p>
+          </div>
+          <p class="label accent">Biological mechanism</p>
+          <p class="body-m">A soap film always settles into the smallest surface that can hold its volume; where bubbles meet, they form hexagons. Radiolarians build glassy, geodesic skeletons on the same rule: the most strength from the least material.</p>
+        </div>
+      </section>
+      <section class="grid ch4__trans" aria-label="Architectural translation">
+        <div class="ch4__text">
+          <p class="label accent">Architectural translation</p>
+          <p class="body-l" data-lines>Grimshaw laid the biomes into a disused clay pit as clusters of intersecting geodesic domes, bubbles that adapt to uneven ground. A lightweight steel lattice of hexagons carries inflated ETFE cushions in place of glass.</p>
+          <p class="body-l muted" data-lines>Each cushion is three layers of foil at a fraction of the weight of glass. It lets ultraviolet light through for the plants, insulates like double glazing, and can be repaired where it hangs.</p>
+          <p class="figcap"><span class="label">Fig. 4.3</span><span class="caption muted">ETFE cushions on the hex frame; the biomes from the rim of the pit.</span></p>
+        </div>
+        <div class="honeycomb">
+          <div class="hex reveal-hex hc hc--a" data-speed="0.9" data-cursor="View"><img src="/img/e2.jpg" alt="Inside a biome: the hexagonal frame above tropical planting." width="1406" height="937" loading="lazy" decoding="async"></div>
+          <div class="hex reveal-hex hc hc--b" data-speed="1.1" data-cursor="View"><img src="/img/e3.jpg" alt="The domes clustered in the clay pit." width="2200" height="1333" loading="lazy" decoding="async"></div>
+          <div class="hex reveal-hex hc hc--c" data-speed="1" data-cursor="View"><img src="/img/e4.jpg" alt="Looking up through the tropical biome's hexagonal roof." width="2400" height="1594" loading="lazy" decoding="async"></div>
+        </div>
+      </section>
+      <section class="band band--moss grid metrics ch4__metrics" data-tone="dark" aria-label="Impact">
+        <p class="label metrics__label">Impact</p>
+        <div class="metric"><span class="label">Metric 01</span><p class="metric__fig"><span class="numeral-m" data-count="1" data-prefix="≈">≈1</span><span class="h3">%</span></p><p class="body-m">the weight of equivalent glass: the ETFE cushions that replace it</p></div>
+        <div class="metric"><span class="label">Metric 02</span><p class="metric__fig"><span class="numeral-m" data-count="50">50</span><span class="h3">m</span></p><p class="body-m">height of the Rainforest Biome, among the largest indoor rainforests</p></div>
+        <div class="metric"><span class="label">Metric 03</span><p class="metric__fig"><span class="numeral-m" data-count="3">3</span><span class="h3">layers</span></p><p class="body-m">of foil per cushion, inflated with air to insulate the biome</p></div>
+      </section>
+      <a class="next" href="#ch5" data-cursor="Next"><span class="label muted">Next chapter · V</span><span class="display-l next__title">BEIJING NATIONAL STADIUM</span><svg class="next__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+    </article>
+
+    <!-- ============ CHAPTER V ============ -->
+    <article class="ch ch5" id="ch5" data-tone="dark" data-bg="#1C1E18" data-chapter="V · Beijing National Stadium" data-index="4" aria-labelledby="ch5-title">
+      <div class="ch5__open">
+        <div class="ch5__media reveal-weave" data-scrub data-strands="90" data-seed="7"><img src="/img/b3.jpg" alt="Panorama of the Bird's Nest stadium, its steel lattice wrapping the bowl." width="2200" height="586" loading="lazy" decoding="async"></div>
+        <div class="ch5__shade"></div>
+        <header class="grid ch5__head">
+          <div class="chlabel"><span class="label">Chapter V</span><i></i><span class="label muted">05 / 05</span></div>
+          <h2 class="display-xl ch5__title" id="ch5-title"><span class="weave-line">BEIJING</span><span class="weave-line">NATIONAL</span><span class="weave-line">STADIUM</span></h2>
+          <p class="latin muted ch__loc">“The Bird’s Nest”, Olympic Green, Beijing</p>
+        </header>
+      </div>
+      <dl class="grid metas metas--row">
+        <div class="meta"><dt class="label muted">Architects</dt><dd class="body-m">Herzog &amp; de Meuron · CAG</dd></div>
+        <div class="meta"><dt class="label muted">Engineering</dt><dd class="body-m">Arup · with artist Ai Weiwei</dd></div>
+        <div class="meta"><dt class="label muted">Completed</dt><dd class="body-m">2008</dd></div>
+        <div class="meta"><dt class="label muted">Organism</dt><dd class="body-m">The woven nest</dd></div>
+      </dl>
+      <div class="grid"><p class="statement ch5__statement" data-lines>No column, no frame. Just a weave in which every strand holds up its neighbours.</p></div>
+      <section class="grid ch5__spec" aria-label="Specimen">
+        <div class="ch5__side">
+          <div class="specimen">
+            <p class="label accent">Organism · Specimen 05</p>
+            <p class="latin">Nidus</p>
+            <p class="label muted">The woven nest</p>
+            <p class="body-m muted">Latin for nest. Built by beak, one strand at a time, from whatever the place provides.</p>
+          </div>
+          <p class="label accent">Biological mechanism</p>
+          <p class="body-m">A nest has no frame. Hundreds of twigs, each weak alone, are woven so that every piece braces its neighbours. Load wanders through the mesh by many paths, so the whole holds even when a strand fails.</p>
+        </div>
+        <figure class="ch5__art">
+          <div class="frame reveal-weave" data-strands="44" data-seed="5" data-cursor="View"><img src="/img/w1.jpg" alt="A baya weaver clinging to its hanging nest, woven from strips of grass." width="1600" height="2240" loading="lazy" decoding="async"></div>
+          <figcaption class="caption muted">Fig. 5.2 · A baya weaver at work. Hundreds of grass strips, no two parallel; pull one and the nest still hangs.</figcaption>
+        </figure>
+      </section>
+      <section class="grid ch5__trans" aria-label="Architectural translation">
+        <figure class="ch5__portrait">
+          <div class="frame reveal-weave" data-strands="40" data-seed="3" data-cursor="View"><img src="/img/b1.jpg" alt="Steel members of the stadium crossing at many angles." width="1512" height="1871" loading="lazy" decoding="async"></div>
+          <figcaption class="figcap"><span class="label">Fig. 5.3</span><span class="caption muted">Structure and façade are the same members.</span></figcaption>
+        </figure>
+        <div class="ch5__text">
+          <p class="label accent">Architectural translation</p>
+          <p class="body-l" data-lines>Herzog &amp; de Meuron, with Arup and Ai Weiwei, let structure and façade become one woven lattice of steel. The seemingly random members carry the roof and brace each other; there is no separate frame hidden behind the skin.</p>
+          <p class="body-l muted" data-lines>Translucent ETFE fills the gaps in the roof to keep out rain and let in light, and an acoustic membrane beneath softens the roar of the crowd. Rainwater from the roof is collected and reused on site.</p>
+          <div class="frame reveal-weave ch5__land" data-strands="34" data-seed="11" data-cursor="View"><img src="/img/b2.jpg" alt="The stadium seen from across a lawn on a clear day." width="2200" height="1238" loading="lazy" decoding="async"></div>
+        </div>
+      </section>
+      <section class="grid ledger" aria-label="Impact">
+        <p class="label accent ledger__label">Impact</p>
+        <div class="ledger__row"><p class="ledger__fig"><span class="numeral-m" data-count="42000">42,000</span><span class="h3 accent">t</span></p><p class="body-l muted">of steel woven into the structure</p></div>
+        <div class="ledger__row"><p class="ledger__fig"><span class="numeral-m" data-count="91000">91,000</span><span class="h3 accent">seats</span></p><p class="body-l muted">for the 2008 Olympic Games</p></div>
+        <div class="ledger__row"><p class="ledger__fig"><span class="numeral-m">330 × 220</span><span class="h3 accent">m</span></p><p class="body-l muted">footprint of the nest, standing 69 m tall</p></div>
+      </section>
+      <a class="next" href="#coda" data-cursor="Next"><span class="label muted">Coda</span><span class="display-l next__title">GROWN, NOT BUILT</span><svg class="next__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+    </article>
+
+    <!-- ============ CODA ============ -->
+    <section class="coda" id="coda" data-tone="dark" data-bg="#1C1E18" data-chapter="Coda" aria-labelledby="coda-title">
+      <div class="coda__media"><img src="/img/root.jpg" alt="A living root bridge in Meghalaya: fig roots trained across a stream until they became a walkway." width="2400" height="1402" loading="lazy" decoding="async"></div>
+      <div class="coda__shade"></div>
+      <p class="label accent coda__kicker">Coda</p>
+      <h2 class="display-xl coda__title" id="coda-title" data-chars>GROWN,<br>NOT BUILT.</h2>
+      <div class="grid recap">
+        <p class="label accent recap__label">What the organisms taught</p>
+        <div class="recap__head"><span class="label muted">Organism</span><span class="label muted">Principle</span><span class="label muted">Building</span></div>
+        <ol class="recap__list">
+          <li class="recap__row"><span class="label accent">I</span><span class="latin">Venus’ flower basket</span><span class="body-l">Share load across a lattice</span><span class="h3">The Gherkin</span></li>
+          <li class="recap__row"><span class="label accent">II</span><span class="latin">Sacred lotus</span><span class="body-l">Strength from curvature, not mass</span><span class="h3">The Lotus Temple</span></li>
+          <li class="recap__row"><span class="label accent">III</span><span class="latin">The double helix</span><span class="body-l">Rise while turning toward light</span><span class="h3">Tao Zhu Yin Yuan</span></li>
+          <li class="recap__row"><span class="label accent">IV</span><span class="latin">Radiolaria</span><span class="body-l">Most strength from least material</span><span class="h3">Eden Project Biomes</span></li>
+          <li class="recap__row"><span class="label accent">V</span><span class="latin">The woven nest</span><span class="body-l">Redundancy through weaving</span><span class="h3">Beijing National Stadium</span></li>
+        </ol>
+      </div>
+      <footer class="grid colophon" id="colophon">
+        <div><p class="label accent">Colophon</p><p class="body-m muted">Set entirely in Unbounded, from hairline 200 to black 800. Palette: Porcelain Veil, Warm Pebble, Stone Moss, Forest Night. Made as a design study in 2026.</p></div>
+        <div><p class="label accent">Sources</p><p class="body-m muted">Foster + Partners · Bahá’í House of Worship, New Delhi · Vincent Callebaut Architectures · Grimshaw / Eden Project · Herzog &amp; de Meuron, Arup. Figures are as published by the architects and owners; ≈ marks rounded or design-stage values.</p></div>
+        <div><p class="label accent">Images</p><p class="body-m muted">Most photographs are from Wikimedia Commons under the licences listed below. The stadium photographs, the Eden exteriors and the Lotus Temple pool view come from the original study board; credit them before publishing.</p></div>
+        <div class="credits"><p class="label accent">Photography</p><ul class="credits__list caption muted">
+<li><a href="https://commons.wikimedia.org/wiki/File:Komyoji_Rurikoin,_Reflection_of_Fresh_Green_Maple_Leaves_01.jpg" target="_blank" rel="noopener">Ruriko-in, Kyoto</a>, Naokijp, CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe_-_The_Gherkin_from_Leadenhall_St_-_Nov_2006.jpg" target="_blank" rel="noopener">Gherkin, Leadenhall St</a>, Diliff, CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Gherkin,_Londres,_Inglaterra,_2014-08-07,_DD_052.JPG" target="_blank" rel="noopener">Gherkin at night</a>, Diego Delso, CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:London_UK_Gherkin-01.jpg" target="_blank" rel="noopener">Gherkin crown</a>, Uwe Aranas, CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Euplectella_aspergillum_Okeanos.jpg" target="_blank" rel="noopener">Glass sponges</a>, NOAA Okeanos Explorer, Public domain</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Euplectella_aspergillum_regalis_01.jpg" target="_blank" rel="noopener">Sponge skeleton</a>, Owen Anderson, NIWA, CC BY 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Lotus_Temple_in_New_Delhi_03-2016.jpg" target="_blank" rel="noopener">Lotus Temple</a>, A.Savin, FAL</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:The_Lotus_temple_in_Delhi,_India_(7).jpg" target="_blank" rel="noopener">Petal shells</a>, Shagil Kannur, CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera-IMG_3511-1.jpg" target="_blank" rel="noopener">Sacred lotus</a>, C T Johansson, CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Tao_Zhu_Yin_Yuan_20200919.jpg" target="_blank" rel="noopener">Tao Zhu Yin Yuan</a>, Jirka Matousek, CC BY 2.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:20170502_Tao_Zhu_Yin_Yuan.jpg" target="_blank" rel="noopener">Aerial, 2017</a>, ume-y, CC BY 2.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Agora_Tower_20230417.jpg" target="_blank" rel="noopener">Terraces</a>, Yu tptw, CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Haeckel_Phaeodaria_1.jpg" target="_blank" rel="noopener">Radiolaria plate</a>, Ernst Haeckel, Public domain</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Foam_-_big.jpg" target="_blank" rel="noopener">Foam</a>, André Karwath aka Aka, CC BY-SA 2.5</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Interior_of_tropical_biome,_Eden_Project.jpg" target="_blank" rel="noopener">Tropical biome roof</a>, Nilfanion, CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Baya_weaver_(Ploceus_philippinus)_weaving_nest,_Bangladesh.jpg" target="_blank" rel="noopener">Baya weaver</a>, Mahmudul Bari, CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Living_root_bridge,_Maghalaya,_India1.jpg" target="_blank" rel="noopener">Living root bridge</a>, Joydeep Chakraborty, CC BY-SA 4.0</li>
+        </ul></div>
+        <button class="pill seed" type="button" data-cursor="Seed"><span class="label">Back to the seed ↑</span></button>
+        <p class="label muted colophon__end">Bioarchitecture · Vol. 01 · End</p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
