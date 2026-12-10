@@ -480,6 +480,88 @@ section, article, .cover { color: var(--fg); }
   .colophon__end { justify-self: start; }
 }
 
+/* ---------- Mobile refinement: same voice, phone rhythm ---------- */
+@media (max-width: 900px) {
+  :root { --sect: clamp(72px, 18vw, 104px); }
+
+  /* Loader: nothing collides; counter steps down so the line can breathe */
+  .loader__status { display: none; }
+  .loader__specimen { top: 40%; }
+  .loader__quote { bottom: calc(var(--m) + 104px); font-size: clamp(2rem, 9vw, 2.8rem); }
+  .loader__counter { font-size: clamp(3.5rem, 17vw, 5rem); }
+
+  /* Cover: the masthead is sized to the measure, so it always lands edge to edge */
+  .cover__inner { padding-top: calc(var(--hdr) + 6svh); }
+  .cover__quote { font-size: clamp(2.3rem, 10.6vw, 3.4rem); letter-spacing: -0.05em; }
+  .cover__intro { gap: 28px; }
+  .cover__intro .body-l { font-size: 1rem; max-width: 34ch; }
+  .masthead { font-size: calc((100vw - 2 * var(--m)) / 11.8); margin-top: 18px; }
+
+  /* Section rhythm: one phone-sized interval instead of desktop clamps bottoming out */
+  .preface { padding-top: var(--sect); padding-bottom: 72px; }
+  .contents { margin-top: var(--sect); }
+  .ch__head, .ch3__open, .ch4__open { padding-top: calc(var(--hdr) + 56px); }
+  .ch1__spec, .ch2__spec, .ch4__spec, .ch5__spec, .ch2__trans, .ch4__trans, .ch5__trans, .ch3__helix, .ch4__metrics, .recap { margin-top: var(--sect); }
+  .ch1__spec { padding-block: 64px; }
+  .ch1__trans, .ch3__spec { padding-top: var(--sect); }
+  .ch2__trans, .ch5__trans { padding-top: 40px; }
+  .ch4__spec { padding-top: 32px; }
+  .ch4__statement, .ch5__statement, .ch3__statement { margin-top: 64px; }
+  .metrics, .ch3__metrics { padding-block: var(--sect) 64px; }
+  .ledger { padding-block: var(--sect) 48px; }
+  .colophon { margin-top: var(--sect); row-gap: 40px; }
+
+  /* Facts and metas read as a two-up field guide table, never a long list */
+  .metas.grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; }
+  .metas.grid > .meta, .metas--row4 > .meta { grid-column: auto !important; }
+  .metas { row-gap: 24px; }
+
+  /* Contents: each row keeps a small plate, like a specimen tag */
+  .row { grid-template-columns: minmax(0, 1fr) 72px; column-gap: 16px; row-gap: 6px; padding-block: 22px; }
+  .row > *:not(.row__fill):not(.row__thumb) { grid-column: 1 / 2 !important; }
+  .row__thumb { display: block; grid-column: 2 / 3 !important; grid-row: 1 / span 4; align-self: start; margin-top: 4px; }
+  .row__t { font-size: clamp(1.3rem, 6vw, 1.7rem); }
+  .row__o { font-size: 1.05rem; }
+
+  /* Figures: label and caption stay on one baseline */
+  .figcap { gap: 12px; }
+  .figcap .label { white-space: nowrap; }
+
+  /* Photographs get phone-shaped crops instead of shrinking letterboxes */
+  .ch2__hero .frame { aspect-ratio: 4 / 5; }
+  .helix { aspect-ratio: 4 / 3; margin-top: 24px; }
+  .ch3__helix { padding-block: 32px 40px; }
+  .ch3__helixcap { font-size: 0.625rem; }
+  .bleed { height: 78svh; }
+  .ch5__art { margin-top: 40px; }
+  .ch2__card { margin-top: 0 !important; padding-top: 0; }
+  .ch2__art { margin-top: 40px; }
+  .ch4__art { gap: 16px 12px; }
+
+  /* Metrics: tighter stack, figure leads */
+  .metrics { row-gap: 28px; }
+  .metric { gap: 12px; padding-top: 20px; }
+
+  /* Recap: one card per lesson, building as the payoff */
+  .recap__head { display: none; }
+  .recap__row { grid-template-columns: 36px minmax(0, 1fr); row-gap: 4px; padding-block: 22px; }
+  .recap__row > :nth-child(1) { grid-column: 1 / 2 !important; grid-row: 1 / span 3; padding-top: 6px; }
+  .recap__row > :nth-child(2), .recap__row > :nth-child(3), .recap__row > :nth-child(4) { grid-column: 2 / 3 !important; }
+  .recap__row > :nth-child(3) { color: var(--fg-2); font-size: 0.9375rem; }
+  .recap__row > :nth-child(4) { margin-top: 6px; }
+
+  /* Menu: a swipeable rail of plates instead of a cramped grid */
+  .menu { padding-top: calc(var(--hdr) + 48px); }
+  .menu__cards { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(var(--m) * -1); padding-inline: var(--m); scrollbar-width: none; }
+  .menu__cards::-webkit-scrollbar { display: none; }
+  .menu__cards { scroll-padding-inline: var(--m); }
+  .menu__cards > li { flex: 0 0 62vw; scroll-snap-align: start; }
+  .menu__cards .card__img { aspect-ratio: 4 / 5; height: auto; }
+  .menu__foot { gap: 16px 28px; }
+
+  .credits__list { columns: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
